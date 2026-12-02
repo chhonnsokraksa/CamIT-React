@@ -1,0 +1,37 @@
+.plan-card {
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.plan-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--bs-primary);
+  box-shadow: 0 16px 32px rgba(13, 110, 253, 0.2);
+}
+
+/* Outline button fills in when the card is hovered */
+.plan-card .btn-outline-primary {
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease;
+}
+
+.plan-card:hover .btn-outline-primary {
+  background-color: var(--bs-primary);
+  color: #fff;
+}
+
+/* Respect people who turn animations off in their system settings */
+@media (prefers-reduced-motion: reduce) {
+
+  .plan-card,
+  .plan-card .btn-outline-primary {
+    transition: none;
+  }
+
+  .plan-card:hover {
+    transform: none;
+  }
+}

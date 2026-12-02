@@ -1,0 +1,54 @@
+.study-page { min-height: 70vh; }
+
+.tool-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+}
+.tool-card h5 { color: var(--text-dark); }
+
+.timer-ring { position: relative; width: 100%; max-width: 280px; }
+.ring-track { fill: none; stroke: var(--border-color); stroke-width: 10; }
+.ring-progress {
+  fill: none;
+  stroke: var(--primary);
+  stroke-width: 10;
+  stroke-linecap: round;
+  transition: stroke-dashoffset .25s linear;
+}
+.ring-progress.is-break { stroke: var(--accent-pink); }
+.timer-readout {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.timer-time {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-dark);
+}
+
+.streak-count { font-weight: 700; color: var(--accent-pink); }
+.streak-dot {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 2px solid var(--border-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  color: #fff;
+}
+.streak-dot.done { background: var(--primary); border-color: var(--primary); }
+.goal-select { width: auto; }
+.tool-card .progress { height: 10px; background: var(--border-color); }
+.tool-card .progress-bar { background: var(--primary); }
+.tool-card .form-label { color: var(--text-dark); }
