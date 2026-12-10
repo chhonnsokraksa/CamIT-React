@@ -75,7 +75,7 @@ export default function Plans() {
       <div className="container">
         <div className="text-center mb-5">
           <h2 className="section-title">
-            Simple <span className="text-gradient">Pricing</span>
+            <span className="text-gradient">Subcription</span>
           </h2>
           <p className="section-subtitle">
             Start for free and upgrade when you are ready to learn more.

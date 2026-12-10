@@ -23,7 +23,7 @@ export const plans = [
   {
     id: 3,
     name: "Team",
-    price: 49,
+    price: 49.99,
     period: "month",
     features: [
       "Up to 10 learners",
